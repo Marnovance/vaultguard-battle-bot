@@ -1,0 +1,142 @@
+{
+  "at": "2026-12-06T16:38:31.113Z",
+  "rules": "s3.0.1",
+  "developmentSeeds": [
+    51,
+    54
+  ],
+  "holdoutSeeds": [
+    101,
+    110
+  ],
+  "opponents": [
+    "public urban starter",
+    "house hunter",
+    "house brawler"
+  ],
+  "results": [
+    {
+      "name": "two-tanks",
+      "games": 24,
+      "wins": 24,
+      "draws": 0,
+      "losses": 0,
+      "rate": 1,
+      "margin": 155126,
+      "errors": 0,
+      "refused": 0
+    },
+    {
+      "name": "faster-retarget",
+      "games": 24,
+      "wins": 21,
+      "draws": 0,
+      "losses": 3,
+      "rate": 0.875,
+      "margin": 273303,
+      "errors": 0,
+      "refused": 0
+    },
+    {
+      "name": "close-cover",
+      "games": 24,
+      "wins": 21,
+      "draws": 0,
+      "losses": 3,
+      "rate": 0.875,
+      "margin": 273257,
+      "errors": 0,
+      "refused": 0
+    },
+    {
+      "name": "baseline",
+      "games": 24,
+      "wins": 21,
+      "draws": 0,
+      "losses": 3,
+      "rate": 0.875,
+      "margin": 273253,
+      "errors": 0,
+      "refused": 0
+    },
+    {
+      "name": "push-objectives",
+      "games": 24,
+      "wins": 21,
+      "draws": 0,
+      "losses": 3,
+      "rate": 0.875,
+      "margin": 273178,
+      "errors": 0,
+      "refused": 0
+    },
+    {
+      "name": "hold-owned",
+      "games": 24,
+      "wins": 21,
+      "draws": 0,
+      "losses": 3,
+      "rate": 0.875,
+      "margin": 262711,
+      "errors": 0,
+      "refused": 0
+    },
+    {
+      "name": "concentrate",
+      "games": 24,
+      "wins": 18,
+      "draws": 0,
+      "losses": 6,
+      "rate": 0.75,
+      "margin": 267666,
+      "errors": 0,
+      "refused": 0
+    },
+    {
+      "name": "four-apcs",
+      "games": 24,
+      "wins": 13,
+      "draws": 0,
+      "losses": 11,
+      "rate": 0.5416666666666666,
+      "margin": 340690,
+      "errors": 0,
+      "refused": 0
+    },
+    {
+      "name": "five-fast",
+      "games": 24,
+      "wins": 10,
+      "draws": 0,
+      "losses": 14,
+      "rate": 0.4166666666666667,
+      "margin": 288777,
+      "errors": 0,
+      "refused": 0
+    }
+  ],
+  "selected": "two-tanks",
+  "holdout": {
+    "baseline": {
+      "games": 60,
+      "wins": 49,
+      "draws": 0,
+      "losses": 11,
+      "rate": 0.8166666666666667,
+      "margin": 527244,
+      "errors": 0,
+      "refused": 0
+    },
+    "candidate": {
+      "games": 60,
+      "wins": 53,
+      "draws": 0,
+      "losses": 7,
+      "rate": 0.8833333333333333,
+      "margin": 304456,
+      "errors": 0,
+      "refused": 0
+    }
+  },
+  "promote": true
+}

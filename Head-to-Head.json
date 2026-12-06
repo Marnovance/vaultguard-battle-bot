@@ -1,0 +1,106 @@
+{
+  "checkedAt": "2026-12-06T16:39:26.403Z",
+  "candidateSha256": "de89266e9b572fa785e6cd652a99f99240611110804054a98d5ecfcf45680944",
+  "baselineSha256": "3a98194c17813505ad74273af7af50bed2bca662a37cf85a3a52aa694d122251",
+  "rules": "s3.0.1",
+  "headToHead": {
+    "seeds": [
+      211,
+      230
+    ],
+    "games": 40,
+    "wins": 26,
+    "draws": 2,
+    "losses": 12,
+    "rate": 0.675
+  },
+  "mapChecks": [
+    {
+      "family": "nature",
+      "seed": 895800839,
+      "side": 0,
+      "won": true,
+      "replayVerified": true
+    },
+    {
+      "family": "nature",
+      "seed": 895800839,
+      "side": 1,
+      "won": true,
+      "replayVerified": true
+    },
+    {
+      "family": "nature",
+      "seed": 3550236600,
+      "side": 0,
+      "won": true,
+      "replayVerified": true
+    },
+    {
+      "family": "nature",
+      "seed": 3550236600,
+      "side": 1,
+      "won": true,
+      "replayVerified": true
+    },
+    {
+      "family": "city",
+      "seed": 1909705065,
+      "side": 0,
+      "won": true,
+      "replayVerified": true
+    },
+    {
+      "family": "city",
+      "seed": 1909705065,
+      "side": 1,
+      "won": true,
+      "replayVerified": true
+    },
+    {
+      "family": "city",
+      "seed": 1283077756,
+      "side": 0,
+      "won": true,
+      "replayVerified": true
+    },
+    {
+      "family": "city",
+      "seed": 1283077756,
+      "side": 1,
+      "won": true,
+      "replayVerified": true
+    },
+    {
+      "family": "bridge",
+      "seed": 3071535816,
+      "side": 0,
+      "won": true,
+      "replayVerified": true
+    },
+    {
+      "family": "bridge",
+      "seed": 3071535816,
+      "side": 1,
+      "won": true,
+      "replayVerified": true
+    },
+    {
+      "family": "bridge",
+      "seed": 2592835032,
+      "side": 0,
+      "won": true,
+      "replayVerified": true
+    },
+    {
+      "family": "bridge",
+      "seed": 2592835032,
+      "side": 1,
+      "won": true,
+      "replayVerified": true
+    }
+  ],
+  "errors": 0,
+  "refused": 0,
+  "promote": true
+}

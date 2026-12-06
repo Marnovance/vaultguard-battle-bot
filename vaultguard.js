@@ -70,7 +70,7 @@ function safeLine(u,e,units){
  return true;
 }
 globalThis.controller={
- draft(h){return ['mbt','apc','apc','scout'];},
+ draft(h){return ['mbt','mbt','scout','scout'];},
  hello(h){R=h.rules;M=h.map;S=h.side;objectives=h.objectives;fields=objectives.map(field);intent={};stuck={};},
  tick(o){
   if(!o.canMove)return {units:[]};

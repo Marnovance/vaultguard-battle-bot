@@ -1,6 +1,6 @@
 {
-  "checkedAt": "2026-12-06T16:17:15.065Z",
-  "sourceSha256": "3a98194c17813505ad74273af7af50bed2bca662a37cf85a3a52aa694d122251",
+  "checkedAt": "2026-12-06T16:39:55.542Z",
+  "sourceSha256": "de89266e9b572fa785e6cd652a99f99240611110804054a98d5ecfcf45680944",
   "rules": "s3.0.1",
   "opponent": "actual public urban starter source, not a similarly named house style",
   "seedRange": [
@@ -8,10 +8,10 @@
     50
   ],
   "games": 40,
-  "wins": 30,
+  "wins": 38,
   "draws": 0,
-  "losses": 10,
-  "winRate": 0.75,
+  "losses": 2,
+  "winRate": 0.95,
   "refusedOrders": 0,
   "replayChecks": 2,
   "errors": 0,
@@ -32,13 +32,13 @@
     {
       "seed": 3337565728,
       "side": 0,
-      "result": "loss",
+      "result": "win",
       "refused": 0
     },
     {
       "seed": 3337565728,
       "side": 1,
-      "result": "loss",
+      "result": "win",
       "refused": 0
     },
     {
@@ -56,13 +56,13 @@
     {
       "seed": 56502658,
       "side": 0,
-      "result": "loss",
+      "result": "win",
       "refused": 0
     },
     {
       "seed": 56502658,
       "side": 1,
-      "result": "loss",
+      "result": "win",
       "refused": 0
     },
     {
@@ -116,13 +116,13 @@
     {
       "seed": 443779575,
       "side": 0,
-      "result": "loss",
+      "result": "win",
       "refused": 0
     },
     {
       "seed": 443779575,
       "side": 1,
-      "result": "loss",
+      "result": "win",
       "refused": 0
     },
     {
@@ -248,13 +248,13 @@
     {
       "seed": 3872769170,
       "side": 0,
-      "result": "loss",
+      "result": "win",
       "refused": 0
     },
     {
       "seed": 3872769170,
       "side": 1,
-      "result": "loss",
+      "result": "win",
       "refused": 0
     }
   ]
