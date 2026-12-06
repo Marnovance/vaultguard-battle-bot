@@ -1,0 +1,261 @@
+{
+  "checkedAt": "2026-12-06T16:17:15.065Z",
+  "sourceSha256": "3a98194c17813505ad74273af7af50bed2bca662a37cf85a3a52aa694d122251",
+  "rules": "s3.0.1",
+  "opponent": "actual public urban starter source, not a similarly named house style",
+  "seedRange": [
+    31,
+    50
+  ],
+  "games": 40,
+  "wins": 30,
+  "draws": 0,
+  "losses": 10,
+  "winRate": 0.75,
+  "refusedOrders": 0,
+  "replayChecks": 2,
+  "errors": 0,
+  "scope": "Local holdout benchmark, not a live ladder rank or qualification",
+  "details": [
+    {
+      "seed": 683129967,
+      "side": 0,
+      "result": "win",
+      "refused": 0
+    },
+    {
+      "seed": 683129967,
+      "side": 1,
+      "result": "win",
+      "refused": 0
+    },
+    {
+      "seed": 3337565728,
+      "side": 0,
+      "result": "loss",
+      "refused": 0
+    },
+    {
+      "seed": 3337565728,
+      "side": 1,
+      "result": "loss",
+      "refused": 0
+    },
+    {
+      "seed": 1697034193,
+      "side": 0,
+      "result": "win",
+      "refused": 0
+    },
+    {
+      "seed": 1697034193,
+      "side": 1,
+      "result": "win",
+      "refused": 0
+    },
+    {
+      "seed": 56502658,
+      "side": 0,
+      "result": "loss",
+      "refused": 0
+    },
+    {
+      "seed": 56502658,
+      "side": 1,
+      "result": "loss",
+      "refused": 0
+    },
+    {
+      "seed": 2710938419,
+      "side": 0,
+      "result": "win",
+      "refused": 0
+    },
+    {
+      "seed": 2710938419,
+      "side": 1,
+      "result": "win",
+      "refused": 0
+    },
+    {
+      "seed": 1070406884,
+      "side": 0,
+      "result": "win",
+      "refused": 0
+    },
+    {
+      "seed": 1070406884,
+      "side": 1,
+      "result": "win",
+      "refused": 0
+    },
+    {
+      "seed": 3724842645,
+      "side": 0,
+      "result": "win",
+      "refused": 0
+    },
+    {
+      "seed": 3724842645,
+      "side": 1,
+      "result": "win",
+      "refused": 0
+    },
+    {
+      "seed": 2084311110,
+      "side": 0,
+      "result": "win",
+      "refused": 0
+    },
+    {
+      "seed": 2084311110,
+      "side": 1,
+      "result": "win",
+      "refused": 0
+    },
+    {
+      "seed": 443779575,
+      "side": 0,
+      "result": "loss",
+      "refused": 0
+    },
+    {
+      "seed": 443779575,
+      "side": 1,
+      "result": "loss",
+      "refused": 0
+    },
+    {
+      "seed": 3098215336,
+      "side": 0,
+      "result": "win",
+      "refused": 0
+    },
+    {
+      "seed": 3098215336,
+      "side": 1,
+      "result": "win",
+      "refused": 0
+    },
+    {
+      "seed": 1457683801,
+      "side": 0,
+      "result": "loss",
+      "refused": 0
+    },
+    {
+      "seed": 1457683801,
+      "side": 1,
+      "result": "loss",
+      "refused": 0
+    },
+    {
+      "seed": 4112119562,
+      "side": 0,
+      "result": "win",
+      "refused": 0
+    },
+    {
+      "seed": 4112119562,
+      "side": 1,
+      "result": "win",
+      "refused": 0
+    },
+    {
+      "seed": 2471588027,
+      "side": 0,
+      "result": "win",
+      "refused": 0
+    },
+    {
+      "seed": 2471588027,
+      "side": 1,
+      "result": "win",
+      "refused": 0
+    },
+    {
+      "seed": 831056492,
+      "side": 0,
+      "result": "win",
+      "refused": 0
+    },
+    {
+      "seed": 831056492,
+      "side": 1,
+      "result": "win",
+      "refused": 0
+    },
+    {
+      "seed": 3485492253,
+      "side": 0,
+      "result": "win",
+      "refused": 0
+    },
+    {
+      "seed": 3485492253,
+      "side": 1,
+      "result": "win",
+      "refused": 0
+    },
+    {
+      "seed": 1844960718,
+      "side": 0,
+      "result": "win",
+      "refused": 0
+    },
+    {
+      "seed": 1844960718,
+      "side": 1,
+      "result": "win",
+      "refused": 0
+    },
+    {
+      "seed": 204429183,
+      "side": 0,
+      "result": "win",
+      "refused": 0
+    },
+    {
+      "seed": 204429183,
+      "side": 1,
+      "result": "win",
+      "refused": 0
+    },
+    {
+      "seed": 2858864944,
+      "side": 0,
+      "result": "win",
+      "refused": 0
+    },
+    {
+      "seed": 2858864944,
+      "side": 1,
+      "result": "win",
+      "refused": 0
+    },
+    {
+      "seed": 1218333409,
+      "side": 0,
+      "result": "win",
+      "refused": 0
+    },
+    {
+      "seed": 1218333409,
+      "side": 1,
+      "result": "win",
+      "refused": 0
+    },
+    {
+      "seed": 3872769170,
+      "side": 0,
+      "result": "loss",
+      "refused": 0
+    },
+    {
+      "seed": 3872769170,
+      "side": 1,
+      "result": "loss",
+      "refused": 0
+    }
+  ]
+}
